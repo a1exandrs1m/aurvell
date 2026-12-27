@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Установка Fabric и модов в TLauncher — AURVELL</title>
+<link rel="icon" href="compass.webp"><link rel="stylesheet" href="style.css?v=mods1"></head>
+<body><main class="manual">
+<a class="back" href="./#join"><img src="compass.webp" alt="">AURVELL</a>
+<h1>Как играть через TLauncher</h1>
+<p class="spec">Minecraft Java 26.3 · Fabric Loader 0.20.1 · Java 25</p>
+<p><a href="./#join">Скачать архив модов</a> · <a href="#update">Обновить установленную сборку</a></p>
+<h2>1. Выберите версию игры</h2>
+<ol><li>Откройте TLauncher и выберите свой игровой аккаунт. Для закрытого теста нужен ник, который добавили в белый список.</li>
+<li>В списке версий внизу окна выберите <strong>Fabric 26.3</strong>. Обычная версия 26.3, Forge и OptiFine для этой сборки не подходят.</li>
+<li>Запустите игру и дождитесь главного меню. Закройте игру. Откройте папку игры через значок папки в TLauncher. Если для профиля указана отдельная папка, используйте её.</li>
+<li>Откройте <code>logs/latest.log</code> в блокноте. Найдите строку <code>Loading Minecraft 26.3 with Fabric Loader 0.20.1</code>. Если она есть, переходите к шагу 2.</li></ol>
+<details><summary>Нет Fabric 26.3 или загрузчик другой версии?</summary>
+<ol><li>Сначала запустите обычную <strong>26.3</strong> до меню. Закройте игру и TLauncher.</li>
+<li>Скачайте <a href="https://fabricmc.net/use/installer/">установщик Fabric для Windows</a>. Номер самого установщика может отличаться от номера загрузчика.</li>
+<li>На вкладке <strong>Client</strong> выберите <strong>Minecraft Version 26.3</strong> и <strong>Loader Version 0.20.1</strong>. Укажите каталог Minecraft с папками <code>versions</code> и <code>libraries</code>. Нажмите <strong>Install</strong>.</li>
+<li>Снова откройте TLauncher. Выберите появившуюся версию с <strong>fabric-loader</strong>, <strong>0.20.1</strong> и <strong>26.3</strong> в названии. Запустите игру и снова проверьте журнал.</li></ol>
+<p>При ошибке версии Java выберите 64-разрядную Java 25 в настройках TLauncher. <a href="https://tlauncher.org/en/how-install-fabric.html">Справка TLauncher</a>.</p></details>
+<h2>2. Установите четыре мода</h2>
+<p>При закрытой игре распакуйте ZIP. В игровой папке откройте или создайте <code>mods</code>. Скопируйте туда четыре файла. Они должны лежать прямо в <code>mods</code>, без вложенной папки и без ZIP.</p>
+<ul><li>asim_authui.jar</li><li>asim_minimap.jar</li><li>asim_playerui.jar</li><li>fabric-api-0.170.0+26.3.jar</li></ul>
+<p>Fabric API уже в архиве. Fabric Loader устанавливается отдельно на шаге 1. Для графики по желанию добавьте <a href="https://modrinth.com/mod/sodium/version/WpLMZKBh">Sodium 0.9.4</a>. Для шейдеров вместе с ним установите <a href="https://modrinth.com/mod/iris/version/fvZhQOqk">Iris 1.12.3</a>.</p>
+<h2>3. Подключитесь к острову</h2>
+<p>Снова запустите выбранный профиль Fabric. Откройте «Сетевая игра» → «Добавить сервер». Название — AURVELL, адрес — <strong>play.aurvell.ru</strong>. Сохраните сервер и подключитесь. Если уже играли, используйте прежний аккаунт и вход в существующего персонажа.</p>
+<h2 id="update">Как обновить моды</h2>
+<p>Проверьте дату рядом с кнопкой «Играть». Если вышло обновление, закройте игру и <a href="./#join">скачайте свежий ZIP</a>. Перенесите предыдущие версии четырёх модов в резервную папку вне <code>mods</code>. Скопируйте новые JAR. Не оставляйте две версии Fabric API. Сохранения, настройки и другие моды трогать не нужно.</p>
+<p><a href="./#join">← Вернуться к загрузке и адресу сервера</a></p>
+</main></body></html>
