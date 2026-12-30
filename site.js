@@ -16,3 +16,14 @@ document.querySelectorAll('[data-id]').forEach(btn=>btn.onclick=()=>{
 get('close').onclick=()=>dialog.close();
 dialog.onclick=e=>{if(e.target===dialog&&!dialog.matches(':hover'))dialog.close()};
 get('copy').onclick=async()=>{const h=get('host'),r=get('result');try{await navigator.clipboard.writeText(h.textContent);r.textContent='Адрес скопирован'}catch{getSelection().selectAllChildren(h);r.textContent='Адрес выделен. Выберите «Копировать».'}};
+
+const castlePhoto=document.getElementById('castle-photo');
+if(castlePhoto){
+ const reveal=()=>{castlePhoto.src=castlePhoto.dataset.src;};
+ if('IntersectionObserver' in window){
+  const observer=new IntersectionObserver(entries=>{
+   if(entries.some(entry=>entry.isIntersecting)){observer.disconnect();reveal();}
+  },{rootMargin:'280px'});
+  observer.observe(castlePhoto);
+ }else reveal();
+}

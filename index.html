@@ -3,7 +3,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AURVELL — Один остров. Тысячи историй.</title>
 <meta name="description" content="Авторский RPG-мир на базе Minecraft Java. Жизнь города, профессии, торговля и условия закрытого тестирования.">
-<link rel="icon" href="compass.webp"><link rel="preload" href="island.webp" as="image"><link rel="stylesheet" href="style.css?v=mods1">
+<link rel="icon" href="compass.webp"><link rel="preload" href="island.webp" as="image" fetchpriority="high"><link rel="stylesheet" href="style.css?v=mods1">
 </head><body id="home">
 <header><a class="brand" href="#home"><img src="compass.webp" alt="">AURVELL</a>
 <nav id="nav" aria-label="Основное меню"><a href="#home" aria-current="location">Главная</a><a href="#world">О мире</a><a href="#mechanics">Механики</a><a href="#news">Новости</a></nav>
@@ -15,25 +15,26 @@
 <h1><img src="logo.webp" alt="AURVELL">Один остров. Тысячи историй.</h1>
 <p class="subtitle">Авторский RPG-мир на базе Minecraft</p>
 <div class="actions"><a class="frame green" href="#join">Играть</a><a class="frame" href="#world">Узнать больше</a></div>
-<div class="status"><span>Моды обновлены <time class="packdate" datetime="2026-12-29">29.12.2026</time></span><a href="#join" aria-label="aurvell.ru — информация о подключении"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M3 9H21M3 15H21"/></svg>aurvell.ru</a></div>
+<div class="status"><span>Моды обновлены <time class="packdate" datetime="2026-12-30">30.12.2026</time></span><a href="#join" aria-label="aurvell.ru — информация о подключении"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4" ry="10"/><path d="M3 9H21M3 15H21"/></svg>aurvell.ru</a></div>
 </div></section>
 <section id="mechanics" aria-label="Механики"><i class="gem"></i>
-<button data-id="0"><img src="art0.webp" alt=""><span><img src="icon0.webp" alt="">Профессии</span></button>
-<button data-id="1"><img src="art1.webp" alt=""><span><img src="icon1.webp" alt="">Недвижимость</span></button>
-<button data-id="2"><img src="art2.webp" alt=""><span><img src="icon2.webp" alt="">Подземелья</span></button>
-<button data-id="3"><img src="art3.webp" alt=""><span><img src="icon3.webp" alt="">Экономика</span></button>
+<button data-id="0"><img src="art0.webp" loading="lazy" decoding="async" fetchpriority="low" alt=""><span><img src="icon0.webp" loading="lazy" decoding="async" fetchpriority="low" alt="">Профессии</span></button>
+<button data-id="1"><img src="art1.webp" loading="lazy" decoding="async" fetchpriority="low" alt=""><span><img src="icon1.webp" loading="lazy" decoding="async" fetchpriority="low" alt="">Недвижимость</span></button>
+<button data-id="2"><img src="art2.webp" loading="lazy" decoding="async" fetchpriority="low" alt=""><span><img src="icon2.webp" loading="lazy" decoding="async" fetchpriority="low" alt="">Подземелья</span></button>
+<button data-id="3"><img src="art3.webp" loading="lazy" decoding="async" fetchpriority="low" alt=""><span><img src="icon3.webp" loading="lazy" decoding="async" fetchpriority="low" alt="">Экономика</span></button>
 </section>
-<section id="world" class="chapter"><div><small>О мире</small><h2>За городскими воротами</h2><p>Первую прогулку начните с Торвина. Он покажет, где искать задания. Дальше решайте сами, идти ли на смену в кузницу, заглянуть на рынок или выйти за стены города.</p></div><figure><img src="castle.jpg" loading="lazy" alt="Замок с бирюзовыми башнями"><figcaption>Ранний рендер замка. Панорама и иллюстрации выше — художественный концепт.</figcaption></figure></section>
+<section id="world" class="chapter"><div><small>О мире</small><h2>За городскими воротами</h2><p>Первую прогулку начните с Торвина. Он покажет, где искать задания. Дальше решайте сами, идти ли на смену в кузницу, заглянуть на рынок или выйти за стены города.</p></div><figure><img id="castle-photo" data-src="castle.jpg" alt="Замок с бирюзовыми башнями" decoding="async"><noscript><style>#castle-photo{display:none}</style><img src="castle.jpg" loading="lazy" alt="Замок с бирюзовыми башнями"></noscript><figcaption>Ранний рендер замка. Панорама и иллюстрации выше — художественный концепт.</figcaption></figure></section>
 <section id="news" class="chapter"><div><small>Новости</small><h2>Город под защитой</h2></div><p>В городе действует защита от враждебных мобов. Если скелет преследует вас до самых ворот, на городской границе погоня закончится. За стенами монстры по-прежнему опасны.</p></section>
 <section id="join" class="chapter">
 <div><small>Сборка AURVELL</small><h2>Скачать моды</h2>
 <p>Minecraft Java 26.3 · Fabric Loader 0.20.1 · Java 25</p>
-<p class="updated">Последнее обновление модов — <time class="packdate" datetime="2026-12-29">29.12.2026</time></p>
-<a class="frame green pack" href="AURVELL-26.3-588d10c1db.zip?v=17f8ec8" download>Скачать ЗБТ №2 · ZIP · <span id="size">20,7 МБ</span></a>
+<p class="updated">Последнее обновление модов — <time class="packdate" datetime="2026-12-30">30.12.2026</time></p>
+<a class="frame green pack" href="AURVELL-26.3-3937c87ab1.zip?v=3937c87ab1" download>Скачать ЗБТ №3 · ZIP · <span id="size">20,7 МБ</span></a>
 <a class="guide" href="tlauncher.html">Как установить моды в TLauncher →</a>
+<p class="note">На бирже можно назначить свою награду за весь заказ. Оставьте поле пустым, чтобы использовать базовую цену.</p>
 <p class="note">В архиве 8 файлов JAR. Голос — N, карта — M, настройки голоса — V. При обновлении замените только предыдущие версии этих модов.</p></div>
 <div><small>Закрытое тестирование</small><h2>Вход на сервер</h2><ol><li>Получите приглашение и убедитесь, что ваш ник в белом списке.</li><li>Установите моды и запустите Fabric 26.3.</li><li>Выберите «Сетевая игра» → «Добавить сервер» и вставьте адрес без порта.</li></ol><code id="host">play.aurvell.ru</code><button class="frame green" id="copy">Скопировать адрес</button><p id="result" role="status"></p></div>
 </section></main>
 <footer><a class="brand" href="#home"><img src="compass.webp" loading="lazy" alt="">AURVELL</a><a href="https://www.twitch.tv/alexandrs1m" rel="noopener">Стримы ASIM на Twitch ↗</a></footer>
 <dialog aria-labelledby="detail"><button id="close" aria-label="Закрыть">×</button><img id="scene" alt=""><h2 id="detail"></h2><p id="text"></p></dialog>
-<script src="site.js"></script></body></html>
+<script defer src="site.js?v=3937c87ab1"></script></body></html>
